@@ -1,0 +1,6 @@
+{
+  "name": "Greenverse",
+  "description": "Planetary Intelligence & Tree Protection Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
